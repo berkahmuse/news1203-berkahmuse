@@ -1,10 +1,11 @@
 # The World in One Day — 3 December 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
-[![rank](https://make.fun/badge/news-image-20261203/berkahmuse/news1203-berkahmuse/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/c/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/berkahmuse/news1203-berkahmuse/rank.svg)](https://make.fun/c/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/berkahmuse/news1203-berkahmuse/reward.svg)](https://make.fun/c/news-image-20261203)
 
 Entry for the make.fun competition
-[news-image-20261203](https://make.fun/bounty/news-image-20261203):
+[news-image-20261203](https://make.fun/c/news-image-20261203):
 sum up Thursday 3 December 2026's world news in one image.
 
 A world map with six numbered pins, one panel per story, plus a ticker.
